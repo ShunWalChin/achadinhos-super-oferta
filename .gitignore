@@ -1,0 +1,21 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Releases e zips (arquivos grandes, nao precisam de versionamento)
+releases/
+*.zip
+
+# Claude Code (configuracoes locais)
+.claude/settings.local.json
+
+# Logs
+*.log
+npm-debug.log*

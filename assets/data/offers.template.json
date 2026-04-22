@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "titulo": "Nome do produto",
+    "descricao": "Descreva o principal beneficio em uma frase curta.",
+    "imagem": "assets/img/products/product-01-placeholder.svg",
+    "link": "https://seu-link-aqui.com"
+  }
+]

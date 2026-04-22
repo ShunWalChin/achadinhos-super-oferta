@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" rx="48" fill="#fff8f2"/>
+  <rect x="120" y="150" width="110" height="220" rx="24" fill="#d8e3d1"/>
+  <rect x="245" y="135" width="110" height="235" rx="24" fill="#c6d8be"/>
+  <rect x="370" y="165" width="110" height="205" rx="24" fill="#e3efdd"/>
+  <text x="300" y="530" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="28" font-weight="700" fill="#6b5a50">Produto 02</text>
+</svg>

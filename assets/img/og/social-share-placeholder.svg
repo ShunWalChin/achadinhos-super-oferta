@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fff4e8"/>
+  <circle cx="190" cy="150" r="130" fill="#ff6a00" opacity="0.18"/>
+  <circle cx="1040" cy="100" r="120" fill="#00b7a8" opacity="0.18"/>
+  <text x="90" y="250" font-family="Poppins, Arial, sans-serif" font-size="68" font-weight="800" fill="#20120c">Achadinhos do Wal</text>
+  <text x="90" y="330" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="500" fill="#6b5a50">Imagem placeholder para compartilhamento social</text>
+  <rect x="90" y="390" width="280" height="74" rx="20" fill="#ff6a00"/>
+  <text x="230" y="437" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Trocar depois</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6a00"/>
+      <stop offset="100%" stop-color="#00b7a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" rx="64" fill="#fff3e7"/>
+  <circle cx="320" cy="230" r="120" fill="url(#bg)"/>
+  <path d="M170 538c30-98 104-146 150-146s120 48 150 146" fill="#20120c" opacity="0.88"/>
+  <text x="320" y="596" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#6b5a50">Substitua pela foto oficial</text>
+</svg>
